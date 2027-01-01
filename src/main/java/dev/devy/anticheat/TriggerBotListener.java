@@ -71,7 +71,7 @@ public final class TriggerBotListener implements Listener {
         return states.computeIfAbsent(player.getUniqueId(), id -> new State());
     }
 
-    private static boolean exempt(Player player) {
+        private boolean exempt(Player player) {
         GameMode mode = player.getGameMode();
         return mode == GameMode.CREATIVE || mode == GameMode.SPECTATOR
                 || plugin.bypassed(player);
